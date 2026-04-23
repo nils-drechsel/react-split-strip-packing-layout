@@ -28,6 +28,6 @@
     "react-rnd": "^10.2.4",
     "react-spring": "9.0.0",
     "use-resize-observer": "7.0.0",
-    "uuid": "8.3.2"
+    "uuid": "14.0.0"
   }
 }
